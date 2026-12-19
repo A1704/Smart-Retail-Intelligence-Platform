@@ -112,7 +112,16 @@ The Power BI report is saved as:
 
 `Smart\_Retail\_Intelligence\_Platform.pbix`
 
+### Dashboard Preview
 
+#### Executive Overview
+![Executive Overview](docs/screenshots/executive_overview.png)
+
+#### Customer Intelligence
+![Customer Intelligence](docs/screenshots/customer_intelligence.png)
+
+#### Product & Geography
+![Product & Geography](docs/screenshots/product_geography.png)
 
 \## Data Quality and Business Rules
 
