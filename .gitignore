@@ -1,0 +1,20 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Project datasets (keep locally, don't upload)
+data/
+
+# Test and log files
+.pytest_cache/
+*.log
+
+# Windows files
+Thumbs.db
