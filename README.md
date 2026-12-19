@@ -152,39 +152,17 @@ The source dataset contains transaction records, not inventory snapshots. Theref
 
 
 
-\## Project Structure
 
-
-
-```text
+## Project Structure
 
 Smart-Retail-Intelligence-Platform/
-
-├── data/
-
-│   ├── raw/
-
-│   ├── staging/
-
-│   └── processed/
-
 ├── docs/
-
 ├── src/
-
 ├── sql/
-
-├── tests/
-
-├── Smart\_Retail\_Intelligence\_Platform.pbix
-
-├── .env
-
+├── Smart_Retail_Intelligence_Platform.pbix
 ├── .gitignore
-
 └── README.md
 
-```
 
 
 
